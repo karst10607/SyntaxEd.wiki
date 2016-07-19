@@ -44,4 +44,7 @@ PhD.
 
 http://www.airitilibrary.com/Publication/alDetailedMesh?docid=10115714-200912-201002050013-201002050013-441-452
 
+Brill, E. (1992). A Simple Rule-based Part of Speech Tagger. In Proceedings of the Workshop on Speech and Natural Language, 112-116. Morristown, NJ:Association for Computational Linguistics.
+
+
 
