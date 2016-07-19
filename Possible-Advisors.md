@@ -5,10 +5,14 @@ Psychology:
 http://psy.nccu.edu.tw/people/bio.php?PID=61928
 
 
-TESOL:
+TESOL and syntax:
+
+http://english.nccu.edu.tw/people/bio.php?PID=37   Focus on community and identity
 
 
-CS:
 
+CS and computational linguistics:
+
+He's a CS professor in NTUCS. https://sites.google.com/site/shoudepublication/ May be a possible candidate. http://www.csie.ntu.edu.tw/~sdlin/profile.html
 
 
