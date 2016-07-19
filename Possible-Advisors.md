@@ -33,10 +33,46 @@ MA.
 鍾柔安
 Angel 	angelgirl811992@hotmail.com 	Neurolinguistics, Language Impairment, Language Acquisition 
 
+徐嘉煜
+Ruben G. Tsui 	RubenTsui@gmail.com; r03142007@ntu.edu.tw 	Construction Grammar, Lexical Semantics, Phonology, Computational Linguistics
+
+吳怡安 Yi-An Wu 	r02142007@ntu.edu.tw 	Computational Linguistics, Natural Language Processing
+
+李柏緯 Po-Wei Li 	david9541222@gmail.com 	Phonology, Lexical Semantics, Code-switching, Typology
+
+ 	林怡馨 Shanon Lin 	r00142004@ntu.edu.tw 	Corpus Linguistics Computational Linguistics
+
+李智堯 Chih-Yao Lee 	chihyaolee@gmail.com 	Computational Linguistics, Corpus Linguistics, Front-End Engineering
+
+
+ 	周伶蓁 Ling-Chen Chou 	qazwert78@gmail.com 	Hemispheric Asymmetry, Semantic Processing, Language Lateralization, Integration of Emotional Words
+
+許靖瑋 Ching-Wei Hsu 	contagious29@hotmail.com 	Cognitive Linguistics, Lexical Semantics, Linguistic Typology
+
+Graduated MA
+
+莊茹涵 Yvonne Chuang 	xxcrossyourheart@gmail.com 	Computational Linguistics, Corpus Linguistics
+
+呂珮瑜 Emily Lu 	r01142003@ntu.edu.tw 	Computational Linguistics, Corpus Linguistics, Emotion Collocation
+
+ 	黃瑾儒 Zoe Huang 	r99142006@ntu.edu.tw 	Computational Linguistics
+
+ 	陳佳音 Chia-Yin Chen 	jopoyop18@gmail.com 	Second Language Acquisition, Cognitive Linguistics
+
+
 
 PhD.
 
 吳芷誼 Chih-Yi Wu 	chihyiwu@gmail.com 	Corpus Linguistics, Second Language Acquisition, Cognitive Linguistics
+
+ 	張瑜芸 Yu-Yun Chang 	yuyun.unita@gmail.com 	Computational Linguistics, Corpus Linguistics, Natural Language Processing
+
+施孟賢 Meng-Hsien Shih 	simon.xian@gmail.com 	Computational Linguistics, Corpus Linguistics, Natural Language Processing
+
+
+Research center:
+
+http://homepage.ntu.edu.tw/~gilntu/ContactInformation.html
 
 
 
