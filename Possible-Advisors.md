@@ -4,17 +4,30 @@ I will keep updating the data.
 Psychology:
 http://psy.nccu.edu.tw/people/bio.php?PID=61928
 
-
 TESOL and syntax:
 
 http://english.nccu.edu.tw/people/bio.php?PID=37   Focus on community and identity
-
-
 
 CS and computational linguistics:
 
 * 1. He's a CS professor in NTUCS. https://sites.google.com/site/shoudepublication/ May be a possible candidate. http://www.csie.ntu.edu.tw/~sdlin/profile.html
 
 * 1. http://www.cs.nccu.edu.tw/~chaolin/
+
+Other graduate students with similar research interest:
+
+http://homepage.ntu.edu.tw/~gilntu/People_M.A.Students.html
+
+MA.
+
+鍾柔安
+Angel 	angelgirl811992@hotmail.com 	Neurolinguistics, Language Impairment, Language Acquisition 
+
+
+PhD.
+
+吳芷誼 Chih-Yi Wu 	chihyiwu@gmail.com 	Corpus Linguistics, Second Language Acquisition, Cognitive Linguistics
+
+
 
 
