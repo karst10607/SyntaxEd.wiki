@@ -10,6 +10,9 @@ http://english.nccu.edu.tw/people/bio.php?PID=37   Focus on community and identi
 
 ### CS and computational linguistics:
 
+http://www.cs.nccu.edu.tw/~chaolin/
+http://www.forex.ntu.edu.tw/people/bio.php?PID=66#personal_writing
+
 
 ### Brain research
 
