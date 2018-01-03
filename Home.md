@@ -1,6 +1,9 @@
 Welcome to the SyntaxEd wiki!
 
 Well, it's hard to start explaining. But here is my roadmap.
+I re-schedule it according to three different departments: Visual-arts, Linguistics, and Programming
+Then I list out all the possible tickets, and reorder them into the three departments. 
+
 
 *  compatibility and deep integration with native console
 * *         upload to google play
