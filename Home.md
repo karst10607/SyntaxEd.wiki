@@ -5,14 +5,19 @@ I re-schedule it according to three different departments: Visual-arts, Linguist
 Then I list out all the possible tickets, and reorder them into the three departments. 
 
 
+Visual-arts
 - compatibility and deep integration with smart phones
 - upload to google play
 - three phases for publishing the app
 - running for test and stability
+
+Linguistics
 - UI templates design
 - plates and layers and buttons
 - feedback system for UX
 - error report button
+
+Programming
 - Bridging the codes and the value output
 - python for powering the analysis module and word segmentation module (NLTK)
 - javascript, html, and CSS for building the app (Appcelerator)
