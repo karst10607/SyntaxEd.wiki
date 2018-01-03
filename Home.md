@@ -12,13 +12,13 @@ Visual-arts
 - running for test and stability
 
 Linguistics
+- design and decide lemma/pos in db column
 - UI templates design
 - plates and layers and buttons
 - feedback system for UX
 - error report button
 
 Programming
-- Bridging the codes and the value output
 - python for powering the analysis module and word segmentation module (NLTK)
 - javascript, html, and CSS for building the app (Appcelerator)
 - Php powered server and data collector/dispatcher (could change to nodejs based in the future)
