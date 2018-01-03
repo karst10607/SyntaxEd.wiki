@@ -12,7 +12,7 @@ Well, it's hard to start explaining. But here is my roadmap.
 *      Bridging the codes and the value output
 * *          python for powering the analysis module and word segmentation module (NLTK)
 * *          javascript, html, and CSS for building the app (Appcelerator)
-* *          Django powered server and data collector/dipatcher
+* *          Php powered server and data collector/dispatcher (could change to nodejs based in the future)
 
 
 'Thesis'
